@@ -94,6 +94,7 @@ firmware version. A firmware that is not adapted still loads the module, but
 | Xiaomi Smart Band 11 | 4.100.155 | Validated: lifecycle and connections in both directions (reference target) |
 | Xiaomi Smart Band 10 Pro | 3.101.043 | Validated: lifecycle and connections in both directions |
 | Xiaomi Smart Band 11 | 4.100.179 | Lifecycle validated, connections not yet tested |
+| Xiaomi Smart Band 11 | 4.100.211 | Validated: physical-device BLE discovery and bidirectional peer messaging |
 | Xiaomi Smart Band 10 Pro | 3.101.036 | Lifecycle validated, connections not yet tested |
 | Xiaomi Smart Band 9 | 3.1.32 | Lifecycle validated, connections not yet tested |
 | Redmi Watch 6 | 3.100.043 | Lifecycle validated, disabled by default |

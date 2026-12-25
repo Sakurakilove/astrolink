@@ -19,6 +19,7 @@ cannot be silently added or dropped.
 | `xiaomi-band-11-4.100.155` | 4.100.155 (Q66) | adapted, probed 18/18 | Recovery target; `docs/ble-abi.md`, `docs/qjs-abi.md` |
 | `xiaomi-band-11-4.100.139` | 4.100.139 (Q66) | adapted | Ported with `tools/fw-match`; `docs/target-139-recovery.md` |
 | `xiaomi-band-11-4.100.179` | 4.100.179 (Q66) | adapted, probed 18/18 | Ported with `tools/fw-match`; `docs/target-179-recovery.md` |
+| `xiaomi-band-11-4.100.211` | 4.100.211 (Q66) | adapted, physical-device BLE peer tested | Audited against exact `.211` `vela_ap.bin`; verified on real hardware (module install, resident activation, BLE discovery and bidirectional peer messaging); `docs/target-211-recovery.md` |
 | `xiaomi-band-10-pro-3.101.043` | 3.101.043 (P67) | adapted, emulator probe 18/18 and both CoC roles | v42; real LE/HELLO, 0/1/511/512-byte SDUs, byte-verified replies and cleanup; `docs/p67-runtime-validation.md` |
 | `xiaomi-band-10-pro-3.101.036` | 3.101.036 (P67) | adapted, independent emulator probe 18/18 | v42; exact-image L2 backend, CLI install/activation and native lifecycle passed; CoC peer run pending |
 | `redmi-watch-6-3.100.043` | 3.100.043 (P65) | isolated lifecycle probe 18/18; default gated | v49; native loading, scan/advertising and Session recreation/cleanup pass; bidirectional CoC pending; `SUPPORTED = false`; `docs/p65-native-publication.md` |
