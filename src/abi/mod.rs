@@ -102,6 +102,9 @@ mod xiaomi_band_11_4_100_155;
 #[cfg(feature = "target-xiaomi-band-11-4-100-179")]
 #[path = "xiaomi_band_11_4_100_179.rs"]
 mod xiaomi_band_11_4_100_179;
+#[cfg(feature = "target-xiaomi-band-11-4-100-211")]
+#[path = "xiaomi_band_11_4_100_211.rs"]
+mod xiaomi_band_11_4_100_211;
 #[cfg(feature = "target-xiaomi-band-9-3-1-32")]
 #[path = "xiaomi_band_9_3_1_32.rs"]
 mod xiaomi_band_9_3_1_32;
@@ -125,6 +128,8 @@ pub use xiaomi_band_11_4_100_139::*;
 pub use xiaomi_band_11_4_100_155::*;
 #[cfg(feature = "target-xiaomi-band-11-4-100-179")]
 pub use xiaomi_band_11_4_100_179::*;
+#[cfg(feature = "target-xiaomi-band-11-4-100-211")]
+pub use xiaomi_band_11_4_100_211::*;
 #[cfg(feature = "target-xiaomi-band-9-3-1-32")]
 pub use xiaomi_band_9_3_1_32::*;
 #[cfg(feature = "target-xiaomi-band-9-pro-3-1-190")]
